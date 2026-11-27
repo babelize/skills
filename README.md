@@ -30,6 +30,8 @@ or, in Claude Code: `/plugin marketplace add babelize/skills` then `/plugin inst
 
 Supports React, Next.js, Vue, React Native / Expo, Django and static HTML.
 
+**Requirements:** Node 18+ and a git repository. Skills that change files want a clean working tree, so your own uncommitted work never gets mixed into the result. `find-hardcoded-strings` is read-only and only needs Node.
+
 **No API key needed.** By default your agent translates the strings itself: Babelize finds and wraps them, wires up i18n and lists exactly what's left to translate, the agent writes the translations, and `babelize check` validates every placeholder and plural. For large apps you can hand translation to your own LLM key (Anthropic, OpenAI, Gemini, Groq, OpenRouter) or Babelize's free hosted tier instead.
 
 ## Why a skill, not just a prompt
