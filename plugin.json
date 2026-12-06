@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "babelize",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Make apps multilingual and keep translations in sync: localize React, Next.js, Vue, React Native, Django and HTML apps, fill missing keys, add languages, translate docs, pseudo-localize, and check translations in CI.",
   "author": { "name": "Babelize", "url": "https://babelize.co" },
   "homepage": "https://github.com/babelize/skills",

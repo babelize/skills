@@ -1,7 +1,7 @@
 {
   "name": "babelize",
   "displayName": "Babelize",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Make apps multilingual and keep translations in sync: localize React, Next.js, Vue, React Native, Django and HTML apps, fill missing keys, add languages, translate docs, pseudo-localize, and check translations in CI.",
   "author": {
     "name": "Babelize",
