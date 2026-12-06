@@ -52,6 +52,15 @@ Asking an agent to "add i18n" works once, for the files it happens to open. Thes
 
 The first gives you a working translated app with no setup. The second is a pseudo-localization pass: every wrapped string and the i18n wiring in `git diff`, with fake text and nothing leaving your machine.
 
+## Privacy and network
+
+The skills are plain instructions; the work is done by the open-source [Babelize CLI](https://www.npmjs.com/package/babelize), which your agent runs with `npx`.
+
+- **Your strings:** by default your agent translates them itself, so they go nowhere new. They are sent elsewhere only if you choose to: to your own LLM provider when you set a key (Anthropic, OpenAI, Gemini, Groq, OpenRouter), or to Babelize when you use the hosted tier with a `BABELIZE_API_KEY`. Code never leaves your machine.
+- **Offline:** `babelize check` and pseudo-localization never use the network.
+- **Telemetry:** the CLI sends anonymous usage events (command, framework, counts, result), never code, strings, file names or keys. Turn it off with `npx babelize telemetry disable`, `BABELIZE_TELEMETRY=0` or `DO_NOT_TRACK=1`. Details: [docs.babelize.co/cli/telemetry](https://docs.babelize.co/cli/telemetry).
+- **`auto-translate-on-push`** connects your repository to the Babelize GitHub App, which needs a Babelize account.
+
 ## Links
 
 - Babelize: https://babelize.co
