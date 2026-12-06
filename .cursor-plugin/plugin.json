@@ -5,9 +5,19 @@
   "description": "Make apps multilingual and keep translations in sync: localize React, Next.js, Vue, React Native, Django and HTML apps, fill missing keys, add languages, translate docs, pseudo-localize, and check translations in CI.",
   "author": {
     "name": "Babelize",
-    "email": "mohit@babelize.co"
+    "url": "https://babelize.co"
   },
   "license": "MIT",
-  "keywords": ["i18n", "localization", "translation", "next-intl", "react-i18next", "vue-i18n", "expo", "django", "mdx"],
+  "keywords": [
+    "i18n",
+    "localization",
+    "translation",
+    "next-intl",
+    "react-i18next",
+    "vue-i18n",
+    "expo",
+    "django",
+    "mdx"
+  ],
   "logo": "assets/icon.png"
 }
